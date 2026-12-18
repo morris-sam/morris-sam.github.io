@@ -95,3 +95,5 @@ layout: default
 [Creating this webpage](/process)
 
 [OM 620 - Calculating inventory safety stock in Python](/safety_stock_calculation)
+
+[OM 621 - Creating Informative Visualizations](/visualizations_creation)
