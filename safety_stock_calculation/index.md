@@ -67,6 +67,7 @@ Filtering by finished goods in the "make to stock" category in the provided data
 - 20 unique manufacturing sites
 - 55 divisions
 - Top 10 Transactions by Order Quantity:
+
 |        | sku_number | inventory_type | stocking_type | lead_time | unit_price  | manufacturing_site | division_code | transaction_date | order_quantity | country       |
 |:-------|:-----------|:---------------|:--------------|:----------|:------------|:-------------------|:--------------|:-----------------|:---------------|:--------------|
 | 754319 | BB9C0690   | FG             | MTS           | 28        | 1008.318397 | CA-B0              | 0377          | 2025-11-18       | 187            | Canada        |
@@ -81,6 +82,7 @@ Filtering by finished goods in the "make to stock" category in the provided data
 | 520992 | DC202113   | FG             | MTS           | 28        | 1005.729106 | Missing            | 81FE          | 2024-12-28       | 180            | Missing       |
 
 - Bottom 10 Transactions by Order Quantity:
+
 |        | sku_number | inventory_type | stocking_type | lead_time | unit_price  | manufacturing_site | division_code | transaction_date | order_quantity | country       |
 |:-------|:-----------|:---------------|:--------------|:----------|:------------|:-------------------|:--------------|:-----------------|:---------------|:--------------|
 | 195318 | 4F93CAC8 | FG | MTS | 14 | 56.314900 | CA-66 | F072 | 2023-09-30 | 0 | Canada |
@@ -95,6 +97,7 @@ Filtering by finished goods in the "make to stock" category in the provided data
 | 131405 | 895AA5DA | FG | MTS | 14 | 56.655244 | JP-41 | 15DF | 2023-07-03 | 0 | Japan |
 
 - Top 10 Transactions by Sales Value:
+
 |        | sku_number | inventory_type | stocking_type | lead_time | unit_price  | manufacturing_site | division_code | transaction_date | order_quantity | sales_value | country |
 |:-------|:-----------|:---------------|:--------------|:----------|:------------|:-------------------|:--------------|:-----------------|:---------------|:--------------|:--------------|
 | 754319 | BB9C0690 | FG | MTS | 28 | 1008.318397 | CA-B0 | 0377 | 2025-11-18 | 187 | 188555.540274 | Canada |
@@ -156,16 +159,19 @@ Using the safety stock formula "SS = z<sub>∝</sub> * σ<sub>D</sub> * √L" wh
 Now that the safety stock is calculated, there were some insights that could be gained from this information.
 
 - SKU with the largest safety stock:
+
 | |  sku_number | min_qty | max_qty | avg_qty | median_qty | variance_qty | std_qty | avg_lead_time | safety_stock_75 | safety_stock_90 | safety_stock_95 |
 |:----|:------------|:--------|:--------|:----------|:-----------|:-------------|:----------|:--------------|:----------------|:----------------|:----------------|
 | 484 | F39BBC11 | 0 | 161 | 77.029494 | 91.0 | 1900.860374 | 43.598857 | 26.487844 | 151.346982 | 287.563988 | 369.084382 |
 
 - SKU with the smallest safety stock:
+
 | | sku_number | min_qty | max_qty | avg_qty | median_qty | variance_qty | std_qty | avg_lead_time | safety_stock_75 | safety_stock_90 | safety_stock_95 |
 |:----|:-----------|:--------|:--------|:---------|:-----------|:-------------|:---------|:--------------|:----------------|:----------------|:----------------|
 | 90 | 2462CBBC | 0 | 22 | 7.840426 | 7.0 | 24.84523 | 4.984499 | 14.0 | 12.579428 | 23.901305 | 30.676993 |
 
 - Average safety stock for each satisfaction level:
+
 | 75% | 90% | 95% |
 |:------------------|:------------------|:------------------|
 | 50.92783897479995 | 96.76448270560736 | 124.1958689900739 |
