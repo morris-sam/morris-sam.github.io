@@ -15,13 +15,15 @@ This project was done in 3 separate assignments, building off each other to prov
 
 Assignment 1 focused on developing the story and the goal of this project, before data is involved. Why do I need this information? Why is it important? Why should the issue at hand be something to be concerned about?
 
-Assignment 2 focused on analyzing the data through different lenses in Python. Trends between different sites, transportation modes, divisions, regions, and even invoice amounts were analyzed for a pattern or something to explain the issue at hand. This step involved creating 22 different visuals, each one comparing whether two variables can determine trends in this delay.
+Assignment 2 focused on analyzing the data through different lenses in Python.
+Trends between different sites, transportation modes, divisions, regions, and even invoice amounts were analyzed for a pattern or something to explain the issue at hand.
+This step involved creating 22 different visuals, each one comparing whether two variables can determine trends in this delay.
 
-![Plot Example](/assets/img/Python.png)
+![Plot Example](/assets/img/om-621/Python.png)
 
 Assignment 3 focused on making visuals reproducible and more accessible by using PowerBI. This dashboard contains 4 sheets, analyzing different statistics and metrics related to the data.
 
-![PowerBI Example](/assets/img/PowerBI.png)
+![PowerBI Example](/assets/img/om-621/PowerBI.png)
 
 Together, these parts navigated the process of explaining the issue, creating customized visualizations, and making filtered visualizations for different categories.
 
@@ -45,11 +47,13 @@ Who: My boss, company logistics manager(s), supply chain director, operations di
 
 What: Issues regarding invoice delays cause difficulties in forecasting the budget of transportation costs, and identifying their sources later on.
 
-How: Interviews with front-line workers and data requests and cleaning. This can be presented as a live presentation with visuals showing the average time between when a shipment is shipped/received, and when the invoice for it arrives.
+How: Interviews with front-line workers and data requests and cleaning.
+This can be presented as a live presentation with visuals showing the average time between when a shipment is shipped/received, and when the invoice for it arrives.
 
 **Part 2: Getting to Know the Audience**
 
-People are not all the same. They will resonate with different visual styles and amounts of data differently. Sometimes they may not even understand the issue at hand. Making sure you understand your audience, how much they know about the issue, and their preferences can change how you convey the main message.
+People are not all the same. They will resonate with different visual styles and amounts of data differently. Sometimes they may not even understand the issue at hand.
+Making sure you understand your audience, how much they know about the issue, and their preferences can change how you convey the main message.
 
 _Example answer:_
 
@@ -75,37 +79,34 @@ To actually begin and analyze the issue, we need data. We don't want something i
 
 _Example answer:_
 
-Since this project is analyzing the delay between each shipment being made and its invoice being received, I would need time-series data containing the shipping and invoice dates for each shipment. This data should ideally contain relevant variables such as division, region, etc.
+Since this project is analyzing the delay between each shipment being made and its invoice being received, I would need time-series data containing the shipping and invoice dates for each shipment.
+This data should ideally contain relevant variables such as division, region, etc.
 
 **Part 4: 3-Minute Story**
 
-A good explanation of the problem and its solution should be able to be told in a 3-minute story without any visuals. It should be summarized by a main idea, which is a single sentence that conveys your point of view and describes the problem.
+A good explanation of the problem and its solution should be able to be told in a 3-minute story without any visuals.
+It should be summarized by a main idea, which is a single sentence that conveys your point of view and describes the problem.
 
 _Example answer:_
 
-Within the last year, {company} has budgeted ${transportation_budget} towards its logistics and
-transportation needs. While what's being budgeted for each month is being spent, it's not just
-being spent on shipments for the relevant month. Shipments are being made and received on
-time, and in a good condition, but our third parties aren't always charging us for doing so in a
-timely manner. We've found that {invoices_after_one_month}% of invoices are received at least
-a month after something is shipped, with a general average being around
-{average_invoice_delay} days. This can result in as much as
-{percentage_spent_for_prior_periods}% of the monthly budget already being allocated to paying
-invoices long after the shipments have been received. This can cause some issues, such as the
-plan three months ago to upgrade the software used in the shipping warehouse to a model that
-would work better than what was being used. However, the invoice for a shipment from two
-months prior came in, and used up the funds that would have started that process. The budget did
-not properly account for an invoice two months after it was shipped, and plans to use it were
-canceled. Late invoices are causing issues for the transportation department and its budget, and I
-hope that reducing this delay can be paid more attention to.
+Within the last year, {company} has budgeted ${transportation_budget} towards its logistics and transportation needs.
+While what's being budgeted for each month is being spent, it's not just being spent on shipments for the relevant month.
+Shipments are being made and received on time, and in a good condition, but our third parties aren't always charging us for doing so in a timely manner.
+We've found that {invoices_after_one_month}% of invoices are received at least a month after something is shipped, with a general average being around {average_invoice_delay} days.
+This can result in as much as {percentage_spent_for_prior_periods}% of the monthly budget already being allocated to paying invoices long after the shipments have been received.
+This can cause some issues, such as the plan three months ago to upgrade the software used in the shipping warehouse to a model that would work better than what was being used.
+However, the invoice for a shipment from two months prior came in, and used up the funds that would have started that process.
+The budget did not properly account for an invoice two months after it was shipped, and plans to use it were canceled.
+Late invoices are causing issues for the transportation department and its budget, and I hope that reducing this delay can be paid more attention to.
 
 **Part 5: Storyboard**
 
-The best way to plan out your story and visuals, is to create another visual in a storyboard. This is an outline of the structure for your communication, planning out what you need and what order to present them in.
+The best way to plan out your story and visuals, is to create another visual in a storyboard.
+This is an outline of the structure for your communication, planning out what you need and what order to present them in.
 
 _Example answer:_
 
-![Storyboard](/assets/img/Storyboard.png)
+![Storyboard](/assets/img/om-621/Storyboard.png)
 
 **Part 6: Information Visualizations**
 
@@ -130,3 +131,105 @@ Having a goal in mind can be a driving force, so knowing what would qualify as "
 _Example answer:_
 
 The company should have a tool available to better estimate and forecast the impact of the delay in receiving invoices for their shipments.
+
+## Assignment 2: Python
+
+For this assignment, there is a dataset that's been received (`tr_data_22_24.csv` in the "Data" folder), containing 208,799 transactions shipped between 2022 and 2024.
+
+This assignment focused on analyzing different visualizations, broken down into 5 parts.
+
+**Part 1: Data Expectation**
+
+This involved revisiting Part 3 of Assignment 1 to see if the data provided matches with what we would need for our end goal.
+
+The provided data works well, as it contains both a "shipped" date and an "invoice received" date for each transaction.
+There are also plenty of variables to look through, and see if there are any commonalities that result in a long delay.
+There may be some issues, as there are some transactions that are missing either a site, transportation mode, or division.
+
+**Part 2: Basic Visuals**
+
+Some basic visuals were generated, showing some general insights about the manufacturing sites and transportation modes.
+
+_A. Which manufacturing site has placed the most transportation tasks?_
+
+![Site with most tasks](/assets/img/om-621/Question_2_A.png)
+
+Site `US77` had the most transportation tasks with 113,989.
+
+_B. Does the answer change when you break the visualization down by region?_
+
+![Site with most tasks by region](/assets/img/om-621/Question_2_B.png)
+
+No, site `US77` has the most for each region.
+
+_C. Which transportation mode has been utilized the most?_
+
+![Highest utilized mode](/assets/img/om-621/Question_2_C.png)
+
+`Less than truck load` has been utilized the most, in 41,413 transactions.
+
+**Part 3: Delay Feature**
+
+One of the things the dataset does not provide is a column specifying the delay between the shipping date and the invoice date.
+Since this is something that is needed for our calculations, a column for it needed to be added.
+
+Now that we have this column, we can start analyzing its data.
+
+_A. Use histograms and density plots to see how delay is distributed across regions and sites._
+
+![Delay by region histogram](/assets/img/om-621/Question_3_A_1.png)
+
+There's a general trend among the regions, but viewing this is difficult since it's based on raw numbers rather than proportion.
+
+![Delay by region density plot](/assets/img/om-621/Question_3_A_2.png)
+
+The densities nearly line up with only slight differences. It doesn't seem like the delay is due to the region the shipment is made from.
+
+![Delay by site histogram](/assets/img/om-621/Question_3_A_3.png)
+
+There's a general trend among the sites, but viewing this is difficult since it's based on raw numbers rather than proportion.
+
+![Delay by site density plot](/assets/img/om-621/Question_3_A_4.png)
+
+Each site seems to have similar rates per delay time frame to at least one other site. `US77` and `US62` are similar to each other, and `CH22`, `NL6F`, and `TH2E` are similar to each other.
+There is definitely a difference, but nothing conclusive or clear yet.
+
+_B. Is there a relationship between delay and the invoice amount, and does any relationship hold across different regions or sites?_
+
+![Invoice amount by delay](/assets/img/om-621/Question_3_B_1.png)
+
+There's a large group of invoices below $15,000 and a delay below 5 weeks. There's also a large group below 9 weeks, with a visible difference between these groups.
+
+![Invoice amount by delay by region](/assets/img/om-621/Question_3_B_2.png)
+
+These patterns continue across regions with little difference.
+
+![Invoice amount by delay by site](/assets/img/om-621/Question_3_B_3.png)
+
+These patterns continue across sites with little difference.
+
+**Part 4: Delay by Mode**
+
+With our delay calculation in the last part, we can look at the spread of the delay by transportation mode.
+
+![Delay by transportation mode](/assets/img/om-621/Question_4.png)
+
+There's two important pieces of information easily visible from this chart:
+
+1. The "Less Than Container Load" mode is spread throughout the entire chart, having delays between 0 and 17 weeks. No other mode spreads this far, with "Full Container Load" next, and spreading from between 0 and 9 weeks.
+2. The "Parcel Air" and "Parcel Ground" shipments are the most controlled, with every invoice being received less than a week after its shipped.
+
+**Part 5: Invoice Time Series**
+
+With delay distribution done, we can begin to look at invoice patterns by shipping date. The best trend for invoice amounts is monthly trend + seasonality, outlined below.
+
+![Invoice amounts by month](/assets/img/om-621/Question_5_A_InvoiceAmount.png)
+
+Starting in December, the sum of invoice amounts usually grows each month before dropping the following December, implying seasonality.
+These drops don't go further than the previous December, and the peaks each November are higher than the previous November, implying a trend that increases over time.
+
+However, invoice amounts is not suitable for our purposes, as we're trying to look at the total _amount_ of invoices, not how much they're worth.
+
+![Invoices by month](/assets/img/om-621/Question_5_C_Final.png)
+
+There isn't really a trend among the amount of shipments in a month, aside that there are between 5,300 and 6,000 shipments per month, with the lowest coming in February, likely because it's a shorted month than the rest.
