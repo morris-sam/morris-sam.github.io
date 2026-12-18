@@ -2,7 +2,7 @@
 layout: default
 ---
 
-**Email:** morrissamuelw@gmail.com | **[LinkedIn](www.linkedin.com/in/samuel-morris-36ab102b5)**
+**Email:** morrissamuelw@gmail.com | **[LinkedIn](https://www.linkedin.com/in/samuel-morris-36ab102b5)**
 
 # Education
 
@@ -33,6 +33,16 @@ layout: default
 | [Warehousing and Distribution Management](https://catalog.csusm.edu/preview_course_nopop.php?catoid=11&coid=42775)                  | OM 445        | Spring 2026    |
 | [Procurement and Supplier Management](https://catalog.csusm.edu/preview_course_nopop.php?catoid=11&coid=42002)                      | OM 442        | Fall 2025      |
 | [Quality Management](https://catalog.csusm.edu/preview_course_nopop.php?catoid=11&coid=43067)                                       | OM 446        | Fall 2025      |
+
+* * *
+
+# Projects
+
+[Creating this webpage](/process)
+
+[OM 620 - Calculating inventory safety stock in Python](/safety_stock_calculation)
+
+[OM 621 - Creating Informative Visualizations](/visualizations_creation)
 
 * * *
 
@@ -87,13 +97,3 @@ layout: default
 <dt>Crystal Ball</dt>
 <dd>Prescriptive Analytics</dd>
 </dl>
-
-* * *
-
-# Projects
-
-[Creating this webpage](/process)
-
-[OM 620 - Calculating inventory safety stock in Python](/safety_stock_calculation)
-
-[OM 621 - Creating Informative Visualizations](/visualizations_creation)
